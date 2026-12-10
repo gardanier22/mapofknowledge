@@ -1,50 +1,59 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import WorldMap from "./WorldMap";
-import { getLearningLevel, LEVEL_LABEL } from "@/lib/learning";
-import type { EntryCounts, MapPlace } from "@/lib/types";
+import PlacePanel from "./PlacePanel";
+import MapLegend from "./MapLegend";
+import type { MapPlace, StatsByCode } from "@/lib/types";
 
 type Props = {
   places: MapPlace[];
-  entryCounts: EntryCounts;
+  stats: StatsByCode;
 };
 
-export default function MapExplorer({ places, entryCounts }: Props) {
+export default function MapExplorer({ places, stats }: Props) {
   const [selectedCode, setSelectedCode] = useState<string | null>(null);
   const [hoveredName, setHoveredName] = useState<string | null>(null);
 
   const placesByCode = useMemo(() => new Map(places.map((p) => [p.code, p])), [places]);
   const selected = selectedCode ? placesByCode.get(selectedCode) : undefined;
-  const sovereign = selected?.sovereignCode ? placesByCode.get(selected.sovereignCode) : undefined;
-  const entryCount = selected ? (entryCounts[selected.code] ?? 0) : 0;
+  const sovereignName = selected?.sovereignCode
+    ? (placesByCode.get(selected.sovereignCode)?.name ?? null)
+    : null;
+  const studiedCount = places.filter((p) => (stats[p.code]?.entryCount ?? 0) > 0).length;
+
+  // Escape closes the panel.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setSelectedCode(null);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
 
   return (
     <div className="relative h-full w-full bg-sky-50">
-      <WorldMap
-        entryCounts={entryCounts}
-        selectedCode={selectedCode}
-        onSelect={setSelectedCode}
-        onHover={setHoveredName}
-      />
+      <WorldMap stats={stats} selectedCode={selectedCode} onSelect={setSelectedCode} onHover={setHoveredName} />
 
-      {/* Hover label */}
+      <h1 className="pointer-events-none absolute left-4 top-4 text-lg font-semibold tracking-tight text-slate-800">
+        Andrew&rsquo;s Map of Knowledge
+      </h1>
+
       {hoveredName && (
-        <div className="pointer-events-none absolute left-4 top-4 rounded-md bg-white/90 px-3 py-1.5 text-sm font-medium text-slate-800 shadow">
+        <div className="pointer-events-none absolute left-1/2 top-4 -translate-x-1/2 rounded-full bg-slate-900/85 px-3 py-1 text-sm font-medium text-white shadow">
           {hoveredName}
         </div>
       )}
 
-      {/* Selected place panel (a fuller version comes in step 2b) */}
+      <MapLegend studied={studiedCount} total={places.length} />
+
       {selected && (
-        <div className="absolute bottom-4 left-4 w-72 rounded-lg bg-white p-4 shadow-lg">
-          <h2 className="text-lg font-semibold text-slate-900">{selected.name}</h2>
-          {sovereign && <p className="text-sm text-slate-500">Territory of {sovereign.name}</p>}
-          <p className="mt-2 text-sm text-slate-700">
-            {LEVEL_LABEL[getLearningLevel(entryCount)]}
-            {entryCount > 0 && ` · ${entryCount} ${entryCount === 1 ? "entry" : "entries"}`}
-          </p>
-        </div>
+        <PlacePanel
+          place={selected}
+          sovereignName={sovereignName}
+          stats={stats[selected.code]}
+          onClose={() => setSelectedCode(null)}
+        />
       )}
     </div>
   );

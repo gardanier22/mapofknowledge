@@ -6,5 +6,12 @@ export type MapPlace = {
   sovereignCode: string | null;
 };
 
-// Entry counts by place code, e.g. { MEX: 4, JPN: 1 }.
-export type EntryCounts = Record<string, number>;
+// What you've recorded about one place.
+export type PlaceStats = {
+  entryCount: number;
+  lastStudied: string | null; // "YYYY-MM-DD"
+  summary: string | null;
+};
+
+// Stats by place code, e.g. { MEX: {...}, JPN: {...} }. Places with nothing recorded are absent.
+export type StatsByCode = Record<string, PlaceStats>;
