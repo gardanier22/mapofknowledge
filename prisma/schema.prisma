@@ -13,6 +13,19 @@ enum PlaceType {
   SUBDIVISION
 }
 
+model User {
+  id        String   @id @default(cuid())
+  name      String
+  email     String   @unique
+  createdAt DateTime @default(now()) @map("created_at")
+
+  profiles PlaceProfile[]
+  entries  JournalEntry[]
+  tags     Tag[]
+
+  @@map("users")
+}
+
 model Place {
   code          String    @id @db.VarChar(10)
   name          String
@@ -25,7 +38,66 @@ model Place {
 
   parent   Place?  @relation("PlaceHierarchy", fields: [parentCode], references: [code])
   children Place[] @relation("PlaceHierarchy")
+  profiles PlaceProfile[]
+  entries  JournalEntry[]
 
   @@index([parentCode])
   @@map("places")
+}
+
+model PlaceProfile {
+  userId    String   @map("user_id")
+  placeCode String   @map("place_code") @db.VarChar(10)
+  summary   String   @default("")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  place Place @relation(fields: [placeCode], references: [code])
+
+  @@id([userId, placeCode])
+  @@map("place_profiles")
+}
+
+model JournalEntry {
+  id        String   @id @default(cuid())
+  userId    String   @map("user_id")
+  placeCode String   @map("place_code") @db.VarChar(10)
+  title     String   @db.VarChar(200)
+  body      String
+  studiedOn DateTime @map("studied_on") @db.Date
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  user  User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  place Place      @relation(fields: [placeCode], references: [code])
+  tags  EntryTag[]
+
+  @@index([userId, placeCode, studiedOn(sort: Desc)])
+  @@map("journal_entries")
+}
+
+model Tag {
+  id        String   @id @default(cuid())
+  userId    String   @map("user_id")
+  name      String   @db.VarChar(100)
+  slug      String   @db.VarChar(100)
+  createdAt DateTime @default(now()) @map("created_at")
+
+  user    User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  entries EntryTag[]
+
+  @@unique([userId, slug])
+  @@map("tags")
+}
+
+model EntryTag {
+  entryId String @map("entry_id")
+  tagId   String @map("tag_id")
+
+  entry JournalEntry @relation(fields: [entryId], references: [id], onDelete: Cascade)
+  tag   Tag          @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@id([entryId, tagId])
+  @@index([tagId])
+  @@map("entry_tags")
 }
