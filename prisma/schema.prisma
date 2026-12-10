@@ -1,0 +1,31 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum PlaceType {
+  COUNTRY
+  TERRITORY
+  SUBDIVISION
+}
+
+model Place {
+  code          String    @id @db.VarChar(10)
+  name          String
+  type          PlaceType
+  parentCode    String?   @map("parent_code") @db.VarChar(10)
+  sovereignCode String?   @map("sovereign_code") @db.VarChar(10)
+  continent     String?
+  region        String?
+  subregion     String?
+
+  parent   Place?  @relation("PlaceHierarchy", fields: [parentCode], references: [code])
+  children Place[] @relation("PlaceHierarchy")
+
+  @@index([parentCode])
+  @@map("places")
+}
