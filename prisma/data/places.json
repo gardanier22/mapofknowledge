@@ -1,0 +1,3012 @@
+[
+  {
+    "code": "ABW",
+    "name": "Aruba",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "NLD",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "AFG",
+    "name": "Afghanistan",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  {
+    "code": "AGO",
+    "name": "Angola",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  {
+    "code": "AIA",
+    "name": "Anguilla",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "GBR",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "ALA",
+    "name": "Åland Islands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "FIN",
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "ALB",
+    "name": "Albania",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "AND",
+    "name": "Andorra",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "ARE",
+    "name": "United Arab Emirates",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "ARG",
+    "name": "Argentina",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "code": "ARM",
+    "name": "Armenia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "ASM",
+    "name": "American Samoa",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "USA",
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Polynesia"
+  },
+  {
+    "code": "ATA",
+    "name": "Antarctica",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Antarctica",
+    "region": "Antarctica",
+    "subregion": "Antarctica"
+  },
+  {
+    "code": "ATF",
+    "name": "French Southern and Antarctic Lands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "FRA",
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Seven seas (open ocean)"
+  },
+  {
+    "code": "ATG",
+    "name": "Antigua and Barbuda",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "AUS",
+    "name": "Australia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand"
+  },
+  {
+    "code": "AUT",
+    "name": "Austria",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  {
+    "code": "AZE",
+    "name": "Azerbaijan",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "BDI",
+    "name": "Burundi",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "BEL",
+    "name": "Belgium",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  {
+    "code": "BEN",
+    "name": "Benin",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "BES",
+    "name": "Caribbean Netherlands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "NLD",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "BFA",
+    "name": "Burkina Faso",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "BGD",
+    "name": "Bangladesh",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  {
+    "code": "BGR",
+    "name": "Bulgaria",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Eastern Europe"
+  },
+  {
+    "code": "BHR",
+    "name": "Bahrain",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "BHS",
+    "name": "Bahamas",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "BLM",
+    "name": "Saint-Barthélemy",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "FRA",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "BLR",
+    "name": "Belarus",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Eastern Europe"
+  },
+  {
+    "code": "BLZ",
+    "name": "Belize",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Central America"
+  },
+  {
+    "code": "BMU",
+    "name": "Bermuda",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "GBR",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "BOL",
+    "name": "Bolivia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "code": "BRA",
+    "name": "Brazil",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "code": "BRB",
+    "name": "Barbados",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "BRN",
+    "name": "Brunei",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  {
+    "code": "BTN",
+    "name": "Bhutan",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  {
+    "code": "BWA",
+    "name": "Botswana",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Southern Africa"
+  },
+  {
+    "code": "CAF",
+    "name": "Central African Republic",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  {
+    "code": "CAN",
+    "name": "Canada",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "CCK",
+    "name": "Cocos Islands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "AUS",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  {
+    "code": "CHE",
+    "name": "Switzerland",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  {
+    "code": "CHL",
+    "name": "Chile",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "code": "CHN",
+    "name": "China",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  {
+    "code": "CIV",
+    "name": "Côte d'Ivoire",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "CMR",
+    "name": "Cameroon",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  {
+    "code": "COD",
+    "name": "Democratic Republic of the Congo",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  {
+    "code": "COG",
+    "name": "Republic of the Congo",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  {
+    "code": "COK",
+    "name": "Cook Islands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "NZL",
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Polynesia"
+  },
+  {
+    "code": "COL",
+    "name": "Colombia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "code": "COM",
+    "name": "Comoros",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "CPV",
+    "name": "Cape Verde",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "CRI",
+    "name": "Costa Rica",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Central America"
+  },
+  {
+    "code": "CUB",
+    "name": "Cuba",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "CUW",
+    "name": "Curaçao",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "NLD",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "CXR",
+    "name": "Christmas Island",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "AUS",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  {
+    "code": "CYM",
+    "name": "Cayman Islands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "GBR",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "CYN",
+    "name": "Northern Cyprus",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "CYP",
+    "name": "Cyprus",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "CZE",
+    "name": "Czech Republic",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Eastern Europe"
+  },
+  {
+    "code": "DEU",
+    "name": "Germany",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  {
+    "code": "DJI",
+    "name": "Djibouti",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "DMA",
+    "name": "Dominica",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "DNK",
+    "name": "Denmark",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "DOM",
+    "name": "Dominican Republic",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "DZA",
+    "name": "Algeria",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Northern Africa"
+  },
+  {
+    "code": "ECU",
+    "name": "Ecuador",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "code": "EGY",
+    "name": "Egypt",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Northern Africa"
+  },
+  {
+    "code": "ERI",
+    "name": "Eritrea",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "ESH",
+    "name": "Western Sahara",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Northern Africa"
+  },
+  {
+    "code": "ESP",
+    "name": "Spain",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "EST",
+    "name": "Estonia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "ETH",
+    "name": "Ethiopia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "FIN",
+    "name": "Finland",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "FJI",
+    "name": "Fiji",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Melanesia"
+  },
+  {
+    "code": "FLK",
+    "name": "Falkland Islands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "GBR",
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "code": "FRA",
+    "name": "France",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  {
+    "code": "FRO",
+    "name": "Faroe Islands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "DNK",
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "FSM",
+    "name": "Federated States of Micronesia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Micronesia"
+  },
+  {
+    "code": "GAB",
+    "name": "Gabon",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  {
+    "code": "GBR",
+    "name": "United Kingdom",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "GEO",
+    "name": "Georgia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "GGY",
+    "name": "Guernsey",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "GBR",
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "GHA",
+    "name": "Ghana",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "GIN",
+    "name": "Guinea",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "GLP",
+    "name": "Guadeloupe",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "FRA",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "GMB",
+    "name": "The Gambia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "GNB",
+    "name": "Guinea-Bissau",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "GNQ",
+    "name": "Equatorial Guinea",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  {
+    "code": "GRC",
+    "name": "Greece",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "GRD",
+    "name": "Grenada",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "GRL",
+    "name": "Greenland",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "DNK",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "GTM",
+    "name": "Guatemala",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Central America"
+  },
+  {
+    "code": "GUF",
+    "name": "French Guiana",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "FRA",
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "code": "GUM",
+    "name": "Guam",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "USA",
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Micronesia"
+  },
+  {
+    "code": "GUY",
+    "name": "Guyana",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "code": "HKG",
+    "name": "Hong Kong",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "CHN",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  {
+    "code": "HMD",
+    "name": "Heard Island and McDonald Islands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "AUS",
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Seven seas (open ocean)"
+  },
+  {
+    "code": "HND",
+    "name": "Honduras",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Central America"
+  },
+  {
+    "code": "HRV",
+    "name": "Croatia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "HTI",
+    "name": "Haiti",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "HUN",
+    "name": "Hungary",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Eastern Europe"
+  },
+  {
+    "code": "IDN",
+    "name": "Indonesia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  {
+    "code": "IMN",
+    "name": "Isle of Man",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "GBR",
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "IND",
+    "name": "India",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  {
+    "code": "IOT",
+    "name": "British Indian Ocean Territory",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "GBR",
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Seven seas (open ocean)"
+  },
+  {
+    "code": "IRL",
+    "name": "Ireland",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "IRN",
+    "name": "Iran",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  {
+    "code": "IRQ",
+    "name": "Iraq",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "ISL",
+    "name": "Iceland",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "ISR",
+    "name": "Israel",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "ITA",
+    "name": "Italy",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "JAM",
+    "name": "Jamaica",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "JEY",
+    "name": "Jersey",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "GBR",
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "JOR",
+    "name": "Jordan",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "JPN",
+    "name": "Japan",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  {
+    "code": "KAS",
+    "name": "Siachen Glacier",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  {
+    "code": "KAZ",
+    "name": "Kazakhstan",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Central Asia"
+  },
+  {
+    "code": "KEN",
+    "name": "Kenya",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "KGZ",
+    "name": "Kyrgyzstan",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Central Asia"
+  },
+  {
+    "code": "KHM",
+    "name": "Cambodia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  {
+    "code": "KIR",
+    "name": "Kiribati",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Micronesia"
+  },
+  {
+    "code": "KNA",
+    "name": "Saint Kitts and Nevis",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "KOR",
+    "name": "South Korea",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  {
+    "code": "KOS",
+    "name": "Kosovo",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "KWT",
+    "name": "Kuwait",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "LAO",
+    "name": "Laos",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  {
+    "code": "LBN",
+    "name": "Lebanon",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "LBR",
+    "name": "Liberia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "LBY",
+    "name": "Libya",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Northern Africa"
+  },
+  {
+    "code": "LCA",
+    "name": "Saint Lucia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "LIE",
+    "name": "Liechtenstein",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  {
+    "code": "LKA",
+    "name": "Sri Lanka",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  {
+    "code": "LSO",
+    "name": "Lesotho",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Southern Africa"
+  },
+  {
+    "code": "LTU",
+    "name": "Lithuania",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "LUX",
+    "name": "Luxembourg",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  {
+    "code": "LVA",
+    "name": "Latvia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "MAC",
+    "name": "Macao",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "CHN",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  {
+    "code": "MAF",
+    "name": "Saint-Martin",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "FRA",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "MAR",
+    "name": "Morocco",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Northern Africa"
+  },
+  {
+    "code": "MCO",
+    "name": "Monaco",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  {
+    "code": "MDA",
+    "name": "Moldova",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Eastern Europe"
+  },
+  {
+    "code": "MDG",
+    "name": "Madagascar",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "MDV",
+    "name": "Maldives",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  {
+    "code": "MEX",
+    "name": "Mexico",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Central America"
+  },
+  {
+    "code": "MHL",
+    "name": "Marshall Islands",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Micronesia"
+  },
+  {
+    "code": "MKD",
+    "name": "North Macedonia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "MLI",
+    "name": "Mali",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "MLT",
+    "name": "Malta",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "MMR",
+    "name": "Myanmar",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  {
+    "code": "MNE",
+    "name": "Montenegro",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "MNG",
+    "name": "Mongolia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  {
+    "code": "MNP",
+    "name": "Northern Mariana Islands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "USA",
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Micronesia"
+  },
+  {
+    "code": "MOZ",
+    "name": "Mozambique",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "MRT",
+    "name": "Mauritania",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "MSR",
+    "name": "Montserrat",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "GBR",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "MTQ",
+    "name": "Martinique",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "FRA",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "MUS",
+    "name": "Mauritius",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "MWI",
+    "name": "Malawi",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "MYS",
+    "name": "Malaysia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  {
+    "code": "MYT",
+    "name": "Mayotte",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "FRA",
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "NAM",
+    "name": "Namibia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Southern Africa"
+  },
+  {
+    "code": "NCL",
+    "name": "New Caledonia",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "FRA",
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Melanesia"
+  },
+  {
+    "code": "NER",
+    "name": "Niger",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "NFK",
+    "name": "Norfolk Island",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "AUS",
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand"
+  },
+  {
+    "code": "NGA",
+    "name": "Nigeria",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "NIC",
+    "name": "Nicaragua",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Central America"
+  },
+  {
+    "code": "NIU",
+    "name": "Niue",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "NZL",
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Polynesia"
+  },
+  {
+    "code": "NLD",
+    "name": "Netherlands",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  {
+    "code": "NOR",
+    "name": "Norway",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "NPL",
+    "name": "Nepal",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  {
+    "code": "NRU",
+    "name": "Nauru",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Micronesia"
+  },
+  {
+    "code": "NZL",
+    "name": "New Zealand",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand"
+  },
+  {
+    "code": "OMN",
+    "name": "Oman",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "PAK",
+    "name": "Pakistan",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  {
+    "code": "PAN",
+    "name": "Panama",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Central America"
+  },
+  {
+    "code": "PCN",
+    "name": "Pitcairn Islands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "GBR",
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Polynesia"
+  },
+  {
+    "code": "PER",
+    "name": "Peru",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "code": "PHL",
+    "name": "Philippines",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  {
+    "code": "PLW",
+    "name": "Palau",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Micronesia"
+  },
+  {
+    "code": "PNG",
+    "name": "Papua New Guinea",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Melanesia"
+  },
+  {
+    "code": "POL",
+    "name": "Poland",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Eastern Europe"
+  },
+  {
+    "code": "PRI",
+    "name": "Puerto Rico",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "USA",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "PRK",
+    "name": "North Korea",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  {
+    "code": "PRT",
+    "name": "Portugal",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "PRY",
+    "name": "Paraguay",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "code": "PSE",
+    "name": "Palestine",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "PYF",
+    "name": "French Polynesia",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "FRA",
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Polynesia"
+  },
+  {
+    "code": "QAT",
+    "name": "Qatar",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "REU",
+    "name": "Réunion",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "FRA",
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "ROU",
+    "name": "Romania",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Eastern Europe"
+  },
+  {
+    "code": "RUS",
+    "name": "Russia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Eastern Europe"
+  },
+  {
+    "code": "RWA",
+    "name": "Rwanda",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "SAU",
+    "name": "Saudi Arabia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "SDN",
+    "name": "Sudan",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Northern Africa"
+  },
+  {
+    "code": "SEN",
+    "name": "Senegal",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "SGP",
+    "name": "Singapore",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  {
+    "code": "SGS",
+    "name": "South Georgia and the Islands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "GBR",
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "Seven seas (open ocean)"
+  },
+  {
+    "code": "SHN",
+    "name": "Saint Helena",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "GBR",
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "SJM",
+    "name": "Svalbard Islands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "NOR",
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "SLB",
+    "name": "Solomon Islands",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Melanesia"
+  },
+  {
+    "code": "SLE",
+    "name": "Sierra Leone",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "SLV",
+    "name": "El Salvador",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Central America"
+  },
+  {
+    "code": "SMR",
+    "name": "San Marino",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "SOL",
+    "name": "Somaliland",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "SOM",
+    "name": "Somalia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "SPM",
+    "name": "Saint Pierre and Miquelon",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "FRA",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "SRB",
+    "name": "Serbia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "SSD",
+    "name": "South Sudan",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "STP",
+    "name": "São Tomé and Principe",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  {
+    "code": "SUR",
+    "name": "Suriname",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "code": "SVK",
+    "name": "Slovakia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Eastern Europe"
+  },
+  {
+    "code": "SVN",
+    "name": "Slovenia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "SWE",
+    "name": "Sweden",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "code": "SWZ",
+    "name": "Eswatini",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Southern Africa"
+  },
+  {
+    "code": "SXM",
+    "name": "Sint Maarten",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "NLD",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "SYC",
+    "name": "Seychelles",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "SYR",
+    "name": "Syria",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "TCA",
+    "name": "Turks and Caicos Islands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "GBR",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "TCD",
+    "name": "Chad",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  {
+    "code": "TGO",
+    "name": "Togo",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  {
+    "code": "THA",
+    "name": "Thailand",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  {
+    "code": "TJK",
+    "name": "Tajikistan",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Central Asia"
+  },
+  {
+    "code": "TKL",
+    "name": "Tokelau",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "NZL",
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Polynesia"
+  },
+  {
+    "code": "TKM",
+    "name": "Turkmenistan",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Central Asia"
+  },
+  {
+    "code": "TLS",
+    "name": "Timor-Leste",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  {
+    "code": "TON",
+    "name": "Tonga",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Polynesia"
+  },
+  {
+    "code": "TTO",
+    "name": "Trinidad and Tobago",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "TUN",
+    "name": "Tunisia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Northern Africa"
+  },
+  {
+    "code": "TUR",
+    "name": "Turkey",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "TUV",
+    "name": "Tuvalu",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Polynesia"
+  },
+  {
+    "code": "TWN",
+    "name": "Taiwan",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  {
+    "code": "TZA",
+    "name": "Tanzania",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "UGA",
+    "name": "Uganda",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "UKR",
+    "name": "Ukraine",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Eastern Europe"
+  },
+  {
+    "code": "URY",
+    "name": "Uruguay",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "code": "US-AK",
+    "name": "Alaska",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-AL",
+    "name": "Alabama",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-AR",
+    "name": "Arkansas",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-AZ",
+    "name": "Arizona",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-CA",
+    "name": "California",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-CO",
+    "name": "Colorado",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-CT",
+    "name": "Connecticut",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-DC",
+    "name": "District of Columbia",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-DE",
+    "name": "Delaware",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-FL",
+    "name": "Florida",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-GA",
+    "name": "Georgia",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-HI",
+    "name": "Hawaii",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-IA",
+    "name": "Iowa",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-ID",
+    "name": "Idaho",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-IL",
+    "name": "Illinois",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-IN",
+    "name": "Indiana",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-KS",
+    "name": "Kansas",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-KY",
+    "name": "Kentucky",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-LA",
+    "name": "Louisiana",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-MA",
+    "name": "Massachusetts",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-MD",
+    "name": "Maryland",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-ME",
+    "name": "Maine",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-MI",
+    "name": "Michigan",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-MN",
+    "name": "Minnesota",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-MO",
+    "name": "Missouri",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-MS",
+    "name": "Mississippi",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-MT",
+    "name": "Montana",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-NC",
+    "name": "North Carolina",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-ND",
+    "name": "North Dakota",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-NE",
+    "name": "Nebraska",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-NH",
+    "name": "New Hampshire",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-NJ",
+    "name": "New Jersey",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-NM",
+    "name": "New Mexico",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-NV",
+    "name": "Nevada",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-NY",
+    "name": "New York",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-OH",
+    "name": "Ohio",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-OK",
+    "name": "Oklahoma",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-OR",
+    "name": "Oregon",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-PA",
+    "name": "Pennsylvania",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-RI",
+    "name": "Rhode Island",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-SC",
+    "name": "South Carolina",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-SD",
+    "name": "South Dakota",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-TN",
+    "name": "Tennessee",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-TX",
+    "name": "Texas",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-UT",
+    "name": "Utah",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-VA",
+    "name": "Virginia",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-VT",
+    "name": "Vermont",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-WA",
+    "name": "Washington",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-WI",
+    "name": "Wisconsin",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-WV",
+    "name": "West Virginia",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "US-WY",
+    "name": "Wyoming",
+    "type": "SUBDIVISION",
+    "parentCode": "USA",
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "USA",
+    "name": "United States",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Northern America"
+  },
+  {
+    "code": "UZB",
+    "name": "Uzbekistan",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Central Asia"
+  },
+  {
+    "code": "VAT",
+    "name": "Vatican",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "code": "VCT",
+    "name": "Saint Vincent and the Grenadines",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "VEN",
+    "name": "Venezuela",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "code": "VGB",
+    "name": "British Virgin Islands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "GBR",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "VIR",
+    "name": "United States Virgin Islands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "USA",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean"
+  },
+  {
+    "code": "VNM",
+    "name": "Vietnam",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  {
+    "code": "VUT",
+    "name": "Vanuatu",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Melanesia"
+  },
+  {
+    "code": "WLF",
+    "name": "Wallis and Futuna Islands",
+    "type": "TERRITORY",
+    "parentCode": null,
+    "sovereignCode": "FRA",
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Polynesia"
+  },
+  {
+    "code": "WSM",
+    "name": "Samoa",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Oceania",
+    "region": "Oceania",
+    "subregion": "Polynesia"
+  },
+  {
+    "code": "YEM",
+    "name": "Yemen",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  {
+    "code": "ZAF",
+    "name": "South Africa",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Southern Africa"
+  },
+  {
+    "code": "ZMB",
+    "name": "Zambia",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "code": "ZWE",
+    "name": "Zimbabwe",
+    "type": "COUNTRY",
+    "parentCode": null,
+    "sovereignCode": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  }
+]
